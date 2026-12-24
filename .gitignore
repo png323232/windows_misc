@@ -1,0 +1,35 @@
+# Ignore everything in windows_misc...
+/*
+
+# ...except this file and the for_github folder
+!/.gitignore
+!/for_github/
+
+# Even inside for_github, never upload these:
+
+# VM images and disks (huge, and can contain private data)
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+*.nvram
+*.iso
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Passwords and keys
+*.env
+*.key
+*.pem
+*.pfx
+pw.txt
+secrets*
+
+# Files Windows creates by itself
+Thumbs.db
+desktop.ini
